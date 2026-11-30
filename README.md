@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="./assets/icon.png" alt="B2B Domain Tech-Stack, Email & DNS Enricher" width="128" />
+</p>
+
+<p align="center">
+  <a href="https://apify.com/tnlam/b2b-domain-tech-contact-enricher"><img src="https://img.shields.io/badge/Apify_Store-Live_v1.1.1-00C853?style=flat-square" alt="Apify Store" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=b2b-domain-tech-contact-enricher"><img src="https://img.shields.io/badge/Official_MCP_Registry-Active-2563EB?style=flat-square" alt="Official MCP Registry" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square" alt="MIT License" /></a>
+</p>
 # B2B Domain Tech-Stack, Email & DNS Enricher — MCP, n8n & Clay Starter Kit
 
 Ready-to-use integration templates (MCP for **Claude Desktop / Cursor**, importable **n8n** workflow JSON, **Clay** HTTP setup, and zero-dependency **Python** & **Node.js** clients) for the proxy-free Apify Actor:
