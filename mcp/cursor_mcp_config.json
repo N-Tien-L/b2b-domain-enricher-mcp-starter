@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-b2b-domain-enricher-hosted": {
+      "url": "https://mcp.apify.com/?tools=tnlam/b2b-domain-tech-contact-enricher",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

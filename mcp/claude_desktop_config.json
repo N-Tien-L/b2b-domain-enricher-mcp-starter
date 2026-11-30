@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-b2b-domain-enricher": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "tnlam/b2b-domain-tech-contact-enricher"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
